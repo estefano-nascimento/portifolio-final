@@ -1,0 +1,455 @@
+/* ============================================================
+   style.css — CSS Externo do Portfólio de Estefano Nascimento
+   Demonstra: seletores simples, pseudo-classes, combinadores,
+   pseudo-elementos e seletores de atributo (Questão 4)
+   ============================================================ */
+
+/* ── Seletor universal (Questão 4: seletor simples — universal) ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Seletor de elemento (Questão 4: seletor simples — nome do elemento) ── */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0f0f1a;
+  color: #e0e0e0;
+  scroll-behavior: smooth;
+}
+
+/* ── Seletor de elemento ── */
+h1, h2, h3, h4, h5 {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── Seletor de classe (Questão 4: seletor simples — classe) ── */
+.section-light {
+  background-color: #ffffff;
+  color: #222222;
+  padding: 90px 0;
+}
+
+.section-dark {
+  background-color: #0f0f1a;
+  color: #e0e0e0;
+  padding: 90px 0;
+}
+
+.section-answers {
+  background-color: #f5f5fb;
+  color: #222222;
+  padding: 90px 0;
+}
+
+/* ── Seletor de ID (Questão 4: seletor simples — ID) ── */
+#mainNav {
+  background-color: transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  padding: 12px 0;
+}
+
+#mainNav.scrolled {
+  background-color: #0f0f1a;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Seletor combinador descendente (Questão 4: seletor combinador) ── */
+#mainNav .nav-link {
+  color: #ffffffcc;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+/* ── Pseudo-classe :hover (Questão 4: seletor pseudo-classe) ── */
+#mainNav .nav-link:hover {
+  color: #6c63ff;
+}
+
+/* ── HERO ── */
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+
+.hero-greeting {
+  color: #6c63ff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.hero-name {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.hero-role {
+  font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+  color: #6c63ff;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.hero-bio {
+  color: #b0b0c8;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  max-width: 580px;
+}
+
+/* ── Seletor de classe ── */
+.profile-photo {
+  width: min(300px, 80vw);
+  height: min(300px, 80vw);
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ── BOTÕES ── */
+.btn-primary-custom {
+  background-color: #6c63ff;
+  color: #ffffff;
+  border: 2px solid #6c63ff;
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* ── Pseudo-classe :hover ── */
+.btn-primary-custom:hover {
+  background-color: #5548e0;
+  border-color: #5548e0;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.4);
+}
+
+.btn-outline-custom {
+  background-color: transparent;
+  color: #6c63ff;
+  border: 2px solid #6c63ff;
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline-custom:hover {
+  background-color: #6c63ff;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ── SEÇÃO HEADERS ── */
+.section-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.section-line {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #6c63ff, #a89cff);
+  border-radius: 2px;
+  margin: 0 auto;
+}
+
+/* ── INFO CARDS (Sobre Mim) ── */
+.info-card {
+  background: #ffffff;
+  border: 1px solid #e8e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+/* ── Pseudo-classe :hover ── */
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(108, 99, 255, 0.15);
+}
+
+.info-icon {
+  font-size: 2.2rem;
+  color: #6c63ff;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+/* ── SKILLS ── */
+.skill-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.skill-badge.soft {
+  background-color: #2a2a4a;
+  color: #a89cff;
+  border: 1px solid #6c63ff44;
+}
+
+.skill-badge.tech {
+  background-color: #1a2a1a;
+  color: #7ddf7d;
+  border: 1px solid #4caf5044;
+}
+
+/* ── Pseudo-classe :hover em badges ── */
+.skill-badge:hover {
+  opacity: 0.85;
+  transform: scale(1.04);
+  transition: all 0.15s;
+}
+
+/* ── PROJECTS ── */
+.project-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid #e8e8f0;
+  transition: transform 0.25s, box-shadow 0.25s;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(108, 99, 255, 0.18);
+}
+
+.project-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.project-icon {
+  font-size: 1.8rem;
+  color: #6c63ff;
+}
+
+.project-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6c63ff;
+  background: #f0eeff;
+  padding: 3px 10px;
+  border-radius: 50px;
+}
+
+.project-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.8rem;
+}
+
+.project-desc {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.tech-tag {
+  background: #f0eeff;
+  color: #6c63ff;
+  border-radius: 50px;
+  padding: 3px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.btn-project {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.2s;
+}
+
+.btn-project:hover {
+  background-color: #6c63ff;
+  color: #ffffff;
+}
+
+/* ── CONTATO ── */
+.contact-card {
+  padding: 2rem 1rem;
+}
+
+.contact-icon {
+  font-size: 2.8rem;
+  color: #6c63ff;
+}
+
+/* ── Seletor de atributo (Questão 4: seletor de atributo) ── */
+a[href^="mailto"] {
+  color: #a89cff;
+  text-decoration: none;
+}
+
+a[href^="mailto"]:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Seletor de atributo: links que abrem em nova aba */
+a[target="_blank"] {
+  text-decoration: none;
+}
+
+.contact-link {
+  color: #a89cff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.contact-link:hover {
+  color: #ffffff;
+}
+
+/* ── RESPOSTAS ── */
+.question-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.question-number {
+  background: #6c63ff;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.prop-block {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e0dff8;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.prop-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #3a3a5c;
+  margin-bottom: 0.8rem;
+}
+
+/* ── Seletor combinador filho direto (Questão 4: seletor combinador) ── */
+.prop-block > p {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.css-type-block {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e0dff8;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.css-type-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #3a3a5c;
+  margin-bottom: 0.8rem;
+}
+
+.pros-cons p {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+/* ── Pseudo-elemento ::before (Questão 4: pseudo-elemento) ── */
+.css-type-block::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: #6c63ff;
+  border-radius: 2px;
+  margin-bottom: 1rem;
+}
+
+/* ── Pseudo-elemento ::first-line (Questão 4: pseudo-elemento) ── */
+.hero-bio::first-line {
+  font-weight: 500;
+}
+
+/* ── FOOTER ── */
+.site-footer {
+  background-color: #0a0a14;
+  color: #888;
+  font-size: 0.88rem;
+  padding: 20px 0;
+}
+
+/* ── Pseudo-classe :last-child (Questão 4: pseudo-classe) ── */
+.site-footer p:last-child {
+  opacity: 0.55;
+}
+
+/* ── RESPONSIVIDADE ── */
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+  }
+
+  .hero-bio {
+    margin: 0 auto 1rem;
+  }
+
+  .btn-primary-custom,
+  .btn-outline-custom {
+    width: 100%;
+    text-align: center;
+  }
+
+  .section-light,
+  .section-dark,
+  .section-answers {
+    padding: 60px 0;
+  }
+}

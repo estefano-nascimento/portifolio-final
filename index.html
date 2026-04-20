@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estefano Nascimento | Portfólio</title>
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <!-- CSS Externo (Questão 3 — tipo: externo) -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- CSS Interno (Questão 3 — tipo: interno/embedded) -->
+  <style>
+    /* Estilo interno: destaca blocos de código nas respostas */
+    .code-block {
+      background-color: #1e1e2e;
+      color: #cdd6f4;
+      border-radius: 8px;
+      padding: 1.2rem 1.5rem;
+      font-family: 'Courier New', monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .answer-card {
+      border-left: 4px solid #6c63ff;
+      background: #f8f7ff;
+      border-radius: 0 8px 8px 0;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tag-css {
+      display: inline-block;
+      background: #6c63ff;
+      color: #fff;
+      border-radius: 4px;
+      padding: 2px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">EN</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-item"><a class="nav-link" href="#respostas">Respostas CSS</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / SOBRE MIM ===================== -->
+  <section id="hero" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 order-2 order-lg-1">
+          <p class="hero-greeting">Olá, eu sou</p>
+          <h1 class="hero-name">Estefano Nascimento</h1>
+          <h2 class="hero-role">Data Analyst &amp; Developer</h2>
+          <p class="hero-bio">
+            Iniciei minha carreira no marketing digital, gerindo contas de grandes empresas como Algar Telecom,
+            Mitsubishi e a fintech Neon — o que me proporcionou ampla experiência em mídia paga e sólido domínio
+            em dados. Como analista de Data Analytics, aprofundei-me em GTM, GA4, Amplitude, SQL, BigQuery e
+            dashboards no Looker Studio.
+          </p>
+          <p class="hero-bio">
+            Tenho conhecimentos em C, Java, JavaScript e Python, com foco em IA e machine learning
+            (PyTorch, TensorFlow, Scikit-learn, BERT, Transformers, GPT, Hugging Face). Domino o pipeline
+            completo de engenharia de dados: extração, limpeza, modelagem, treinamento, validação e deploy
+            com Docker e GCP.
+          </p>
+          <p class="hero-bio">
+            Atualmente resido em São Carlos, onde curso <strong>Sistemas de Informação na USP</strong>, e sigo
+            buscando atualização constante na integração entre tecnologia e análise de dados.
+          </p>
+          <div class="mt-4 d-flex gap-3 flex-wrap">
+            <a href="#contato" class="btn btn-primary-custom">Entre em contato</a>
+            <a href="#projetos" class="btn btn-outline-custom">Ver projetos</a>
+          </div>
+        </div>
+        <div class="col-lg-5 order-1 order-lg-2 text-center">
+          <!-- CSS Inline (Questão 3 — tipo: inline): borda e sombra aplicados diretamente no elemento -->
+          <img
+            src="foto_perfil.jpeg"
+            alt="Estefano Nascimento"
+            class="profile-photo"
+            style="border: 4px solid #6c63ff; box-shadow: 0 8px 40px rgba(108,99,255,0.35);"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE MIM ===================== -->
+  <section id="sobre" class="section-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Sobre Mim</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="info-card text-center">
+            <i class="bi bi-mortarboard-fill info-icon"></i>
+            <h5>Formação</h5>
+            <p>Sistemas de Informação — USP São Carlos (em andamento)</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card text-center">
+            <i class="bi bi-geo-alt-fill info-icon"></i>
+            <h5>Localização</h5>
+            <p>São Carlos – SP, Brasil</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card text-center">
+            <i class="bi bi-briefcase-fill info-icon"></i>
+            <h5>Área</h5>
+            <p>Data Analytics · Engenharia de Dados · IA &amp; Machine Learning</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HABILIDADES ===================== -->
+  <section id="habilidades" class="section-dark">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title text-white">Habilidades</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="row g-5">
+        <!-- Soft Skills -->
+        <div class="col-md-6">
+          <h4 class="skills-category text-white mb-4"><i class="bi bi-person-heart me-2"></i>Soft Skills</h4>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-badge soft">Criatividade</span>
+            <span class="skill-badge soft">Trabalho em equipe</span>
+            <span class="skill-badge soft">Resiliência</span>
+            <span class="skill-badge soft">Raciocínio lógico</span>
+            <span class="skill-badge soft">Xadrez</span>
+            <span class="skill-badge soft">Culinária</span>
+            <span class="skill-badge soft">Voluntariado</span>
+          </div>
+        </div>
+        <!-- Tech Skills -->
+        <div class="col-md-6">
+          <h4 class="skills-category text-white mb-4"><i class="bi bi-code-slash me-2"></i>Tecnologias</h4>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-badge tech">Python</span>
+            <span class="skill-badge tech">Pandas</span>
+            <span class="skill-badge tech">PySpark</span>
+            <span class="skill-badge tech">Databricks</span>
+            <span class="skill-badge tech">BeautifulSoup</span>
+            <span class="skill-badge tech">Selenium</span>
+            <span class="skill-badge tech">PyTorch</span>
+            <span class="skill-badge tech">Scikit-learn</span>
+            <span class="skill-badge tech">JavaScript</span>
+            <span class="skill-badge tech">Java</span>
+            <span class="skill-badge tech">Google Tag Manager</span>
+            <span class="skill-badge tech">SQL</span>
+            <span class="skill-badge tech">BigQuery</span>
+            <span class="skill-badge tech">Looker Studio</span>
+            <span class="skill-badge tech">Docker</span>
+            <span class="skill-badge tech">GCP</span>
+            <span class="skill-badge tech">Flask</span>
+            <span class="skill-badge tech">C</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJETOS ===================== -->
+  <section id="projetos" class="section-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Projetos</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="row g-4">
+
+        <!-- Projeto 1 -->
+        <div class="col-md-6">
+          <div class="project-card h-100">
+            <div class="project-header">
+              <i class="bi bi-cpu-fill project-icon"></i>
+              <span class="project-label">Sistemas Operacionais</span>
+            </div>
+            <h4 class="project-title">Testes em Sistemas Operacionais via Docker</h4>
+            <p class="project-desc">
+              Sistema de testes automatizados em sistemas operacionais, executados em máquinas Docker e
+              operados por um frontend web. Os testes avaliam comportamentos do SO em cenários controlados,
+              com interface visual para submissão e visualização de resultados.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mb-4">
+              <span class="tech-tag">C</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Docker</span>
+            </div>
+            <a href="https://github.com/estefano-nascimento/projeto-so" target="_blank" class="btn btn-project">
+              <i class="bi bi-github me-2"></i>Ver no GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="col-md-6">
+          <div class="project-card h-100">
+            <div class="project-header">
+              <i class="bi bi-bar-chart-line-fill project-icon"></i>
+              <span class="project-label">Data Analytics</span>
+            </div>
+            <h4 class="project-title">Pipeline de Engenharia de Dados &amp; ML</h4>
+            <p class="project-desc">
+              Desenvolvimento de pipelines completos de dados: extração via web scraping (BeautifulSoup e
+              Selenium), limpeza e integração, treinamento e validação de modelos de machine learning
+              (Scikit-learn, PyTorch), documentação, versionamento e deploy de APIs REST com Flask e Docker
+              em ambientes GCP.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mb-4">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">BigQuery</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">GCP</span>
+            </div>
+            <a href="https://github.com/estefano-nascimento" target="_blank" class="btn btn-project">
+              <i class="bi bi-github me-2"></i>Ver no GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" class="section-dark">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title text-white">Contato</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4 text-center">
+          <div class="contact-card">
+            <i class="bi bi-envelope-fill contact-icon"></i>
+            <h5 class="text-white mt-3">E-mail</h5>
+            <a href="mailto:estefano.nascimento@gmail.com" class="contact-link">
+              estefano.nascimento@gmail.com
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="contact-card">
+            <i class="bi bi-linkedin contact-icon"></i>
+            <h5 class="text-white mt-3">LinkedIn</h5>
+            <a href="https://www.linkedin.com/in/estefano-nascimento/" target="_blank" class="contact-link">
+              /in/estefano-nascimento
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="contact-card">
+            <i class="bi bi-github contact-icon"></i>
+            <h5 class="text-white mt-3">GitHub</h5>
+            <a href="https://github.com/estefano-nascimento" target="_blank" class="contact-link">
+              /estefano-nascimento
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5">
+        <a href="mailto:estefano.nascimento@gmail.com" class="btn btn-primary-custom btn-lg">
+          <i class="bi bi-send-fill me-2"></i>Enviar mensagem
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESPOSTAS CSS (Q1, Q2, Q3) ===================== -->
+  <section id="respostas" class="section-answers">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Respostas — Atividade CSS</h2>
+        <div class="section-line"></div>
+        <p class="text-muted mt-2">Introdução ao CSS no Desenvolvimento Front-end — USP / SCC0219</p>
+      </div>
+
+      <!-- ── QUESTÃO 1 ── -->
+      <div class="mb-5">
+        <h3 class="question-title"><span class="question-number">1</span> Diferença entre HTML e CSS</h3>
+
+        <div class="answer-card">
+          <span class="tag-css">HTML</span>
+          <p>
+            O <strong>HTML</strong> (HyperText Markup Language) é a linguagem de marcação responsável por definir a
+            <em>estrutura e o conteúdo</em> de uma página web. Ele utiliza <em>tags</em> para organizar os elementos —
+            títulos, parágrafos, imagens, links, listas, formulários — criando o "esqueleto" do documento.
+            Sem CSS, uma página HTML já funciona, mas apresenta apenas o visual padrão do navegador,
+            sem qualquer personalização estética.
+          </p>
+        </div>
+
+        <div class="answer-card">
+          <span class="tag-css">CSS</span>
+          <p>
+            O <strong>CSS</strong> (Cascading Style Sheets) é a linguagem de estilos responsável pela
+            <em>apresentação visual</em> do conteúdo HTML: cores, fontes, espaçamentos, tamanhos, posicionamento e
+            animações. O CSS atua como a "roupa" que veste a estrutura criada pelo HTML, tornando a página
+            visualmente atrativa e adaptável a diferentes dispositivos (<em>responsividade</em>).
+          </p>
+        </div>
+
+        <div class="answer-card">
+          <span class="tag-css">Juntos</span>
+          <p>
+            As duas tecnologias se complementam: o HTML fornece o <strong>conteúdo semântico</strong> e o CSS
+            define <strong>como ele deve ser exibido</strong>. Essa separação de responsabilidades facilita a
+            manutenção — é possível alterar completamente o visual de um site apenas trocando o arquivo CSS,
+            sem tocar no HTML. Juntos, HTML e CSS formam a base de qualquer interface web, sendo o JavaScript
+            responsável pelo comportamento dinâmico.
+          </p>
+        </div>
+      </div>
+
+      <!-- ── QUESTÃO 2 ── -->
+      <div class="mb-5">
+        <h3 class="question-title"><span class="question-number">2</span> Exemplos de Propriedades CSS</h3>
+
+        <!-- Propriedade 1: color -->
+        <div class="prop-block mb-4">
+          <h5 class="prop-name"><i class="bi bi-palette-fill me-2"></i><code>color</code></h5>
+          <p><strong>Para que serve:</strong> Define a cor do texto de um elemento.</p>
+          <p><strong>Como afeta a aparência:</strong> Altera a cor dos caracteres, tornando o conteúdo mais legível, destacado ou alinhado à identidade visual do site.</p>
+          <div class="code-block">/* Exemplo de uso da propriedade color */
+h1 {
+  color: #6c63ff;       /* roxo vibrante para títulos */
+}
+
+p {
+  color: #444444;       /* cinza escuro para corpo de texto — melhor legibilidade */
+}
+
+.destaque {
+  color: #e74c3c;       /* vermelho para chamar atenção */
+}</div>
+        </div>
+
+        <!-- Propriedade 2: font-size + font-family -->
+        <div class="prop-block mb-4">
+          <h5 class="prop-name"><i class="bi bi-type me-2"></i><code>font-size</code> e <code>font-family</code></h5>
+          <p><strong>Para que serve:</strong> <code>font-size</code> controla o tamanho do texto; <code>font-family</code> define a fonte (tipografia) utilizada.</p>
+          <p><strong>Como afeta a aparência:</strong> Texto maior transmite hierarquia (título vs. parágrafo); a escolha da fonte impacta a personalidade e a legibilidade do conteúdo.</p>
+          <div class="code-block">/* Exemplo de uso de font-size e font-family */
+body {
+  font-family: 'Inter', sans-serif;  /* fonte moderna e legível */
+  font-size: 16px;                   /* tamanho base */
+}
+
+h1 {
+  font-size: 3rem;      /* 48px — título grande */
+  font-family: 'Inter', sans-serif;
+}
+
+.caption {
+  font-size: 0.85rem;   /* menor que o padrão — texto auxiliar */
+}</div>
+        </div>
+
+        <!-- Propriedade 3: background-color + padding + border-radius -->
+        <div class="prop-block mb-4">
+          <h5 class="prop-name"><i class="bi bi-square-fill me-2"></i><code>background-color</code>, <code>padding</code> e <code>border-radius</code></h5>
+          <p><strong>Para que serve:</strong> <code>background-color</code> define a cor de fundo; <code>padding</code> adiciona espaçamento interno; <code>border-radius</code> arredonda as bordas.</p>
+          <p><strong>Como afeta a aparência:</strong> Juntas, essas três propriedades são as principais responsáveis pela criação de cards, botões e caixas estilizadas — fundamentais no design moderno.</p>
+          <div class="code-block">/* Exemplo combinado: card e botão */
+.card {
+  background-color: #ffffff;
+  padding: 24px;            /* espaço interno de 24px em todos os lados */
+  border-radius: 12px;      /* cantos arredondados */
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.btn-primario {
+  background-color: #6c63ff;
+  color: #ffffff;
+  padding: 12px 28px;       /* espaço vertical 12px, horizontal 28px */
+  border-radius: 50px;      /* botão com formato de pílula */
+  border: none;
+  cursor: pointer;
+}</div>
+        </div>
+      </div>
+
+      <!-- ── QUESTÃO 3 ── -->
+      <div class="mb-5">
+        <h3 class="question-title"><span class="question-number">3</span> As Três Formas de Aplicar CSS</h3>
+
+        <!-- CSS Inline -->
+        <div class="css-type-block mb-4">
+          <h5 class="css-type-title"><i class="bi bi-1-circle-fill me-2"></i>CSS Inline</h5>
+          <p><strong>Como funciona:</strong> O estilo é escrito diretamente no atributo <code>style</code> do elemento HTML, aplicando-se somente àquele elemento específico.</p>
+          <div class="code-block">&lt;!-- Exemplo de CSS Inline --&gt;
+&lt;img
+  src="foto_perfil.jpeg"
+  alt="Foto de perfil"
+  style="border: 4px solid #6c63ff; box-shadow: 0 8px 40px rgba(108,99,255,0.35);"
+/&gt;
+
+&lt;p style="color: red; font-weight: bold;"&gt;
+  Este parágrafo usa CSS inline.
+&lt;/p&gt;</div>
+          <div class="pros-cons mt-3">
+            <p><strong class="text-success">✔ Vantagens:</strong> Aplica-se imediatamente ao elemento; útil para testes rápidos e sobrescrever estilos externos em casos específicos.</p>
+            <p><strong class="text-danger">✘ Desvantagens:</strong> Mistura estrutura e apresentação; dificulta a manutenção; não é reutilizável; sobrepõe outros estilos tornando o código difícil de gerir em projetos grandes.</p>
+          </div>
+        </div>
+
+        <!-- CSS Interno -->
+        <div class="css-type-block mb-4">
+          <h5 class="css-type-title"><i class="bi bi-2-circle-fill me-2"></i>CSS Interno (Embedded)</h5>
+          <p><strong>Como funciona:</strong> Os estilos são declarados dentro da tag <code>&lt;style&gt;</code> no <code>&lt;head&gt;</code> do documento HTML. Valem para toda a página.</p>
+          <div class="code-block">&lt;!-- Exemplo de CSS Interno --&gt;
+&lt;head&gt;
+  &lt;style&gt;
+    /* Estilo interno: destaca blocos de código nas respostas */
+    .code-block {
+      background-color: #1e1e2e;
+      color: #cdd6f4;
+      border-radius: 8px;
+      padding: 1.2rem 1.5rem;
+      font-family: 'Courier New', monospace;
+    }
+
+    .answer-card {
+      border-left: 4px solid #6c63ff;
+      background: #f8f7ff;
+      padding: 1.2rem 1.5rem;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;</div>
+          <div class="pros-cons mt-3">
+            <p><strong class="text-success">✔ Vantagens:</strong> Todo o CSS está em um único arquivo HTML; útil para páginas simples e únicas; sem requisição HTTP extra.</p>
+            <p><strong class="text-danger">✘ Desvantagens:</strong> Não é reutilizável entre páginas; aumenta o tamanho do HTML; dificulta a separação de responsabilidades em projetos maiores.</p>
+          </div>
+        </div>
+
+        <!-- CSS Externo -->
+        <div class="css-type-block mb-4">
+          <h5 class="css-type-title"><i class="bi bi-3-circle-fill me-2"></i>CSS Externo</h5>
+          <p><strong>Como funciona:</strong> Os estilos ficam em um arquivo <code>.css</code> separado, vinculado ao HTML pela tag <code>&lt;link&gt;</code> no <code>&lt;head&gt;</code>. É o método recomendado para projetos reais.</p>
+          <div class="code-block">&lt;!-- No arquivo HTML — referência ao arquivo externo --&gt;
+&lt;head&gt;
+  &lt;link rel="stylesheet" href="style.css" /&gt;
+&lt;/head&gt;
+
+/* No arquivo style.css */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0f0f1a;
+  color: #e0e0e0;
+}
+
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+  padding-top: 80px;
+}</div>
+          <div class="pros-cons mt-3">
+            <p><strong class="text-success">✔ Vantagens:</strong> Total separação entre estrutura e apresentação; reutilizável em múltiplas páginas; o arquivo CSS pode ser cacheado pelo navegador; facilita manutenção e trabalho em equipe.</p>
+            <p><strong class="text-danger">✘ Desvantagens:</strong> Requer uma requisição HTTP adicional (mínima em prática); se o arquivo CSS falhar em carregar, a página perde o estilo.</p>
+          </div>
+        </div>
+
+        <div class="answer-card mt-4">
+          <p class="mb-0">
+            <strong>Resumo:</strong> Em projetos profissionais, o <strong>CSS externo</strong> é sempre a escolha preferida por
+            sua organização e reusabilidade. O <strong>CSS interno</strong> pode ser útil para páginas isoladas ou para sobrescrever
+            estilos em casos específicos. O <strong>CSS inline</strong> deve ser evitado, sendo aceitável apenas para ajustes
+            pontuais, geração dinâmica de estilos via JavaScript ou e-mails HTML (que não suportam arquivos externos).
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer text-center py-4">
+    <p class="mb-0">© 2025 Estefano Nascimento · Desenvolvido com HTML, CSS &amp; Bootstrap 5</p>
+    <p class="mb-0 mt-1 text-muted small">Portfólio — Atividade CSS · SCC0219 USP São Carlos</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script inline: scroll suave e navbar ativa -->
+  <script>
+    // Navbar: adiciona fundo sólido ao rolar
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('mainNav');
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Scroll suave para links internos
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>
